@@ -6,7 +6,46 @@
 
     <title>Fieldaxis Aerialworks | West Michigan</title>
 
-    <link rel="stylesheet" href="css/style.css">
+    <style>
+*{box-sizing:border-box}
+body{margin:0;background:#faf8f0;color:#202b46;font:17px/1.55 system-ui,sans-serif}
+main,header,footer{width:min(1080px,89%);margin:auto}
+header,footer,.brand{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header,footer{padding:22px 0;font-size:15px}
+a{color:#414f81;text-underline-offset:4px;overflow-wrap:anywhere}
+.brand{font-weight:750;text-decoration:none;line-height:1.2;letter-spacing:.08em;text-transform:uppercase}
+.brand span{display:block;font-size:11px;letter-spacing:.19em}
+section,footer{border-top:1px solid #bac0cb}
+section{padding:clamp(32px,5vw,64px) 0}
+.hero,.pair,.views{display:grid;gap:32px;grid-template-columns:1.2fr 1fr;align-items:center}
+.views{grid-template-columns:repeat(3,1fr);align-items:start}
+h1,h2,h3,p{margin:0 0 16px}
+h1,h2,h3{line-height:1.06;letter-spacing:-.04em}
+h1{font-size:clamp(38px,5.6vw,70px)}
+h2{font-size:clamp(28px,4vw,40px)}
+h3{font-size:22px}
+.label{font:700 13px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em;color:#54608b}
+strong{color:#54608b}
+.btn{display:inline-block;background:#485784;color:white;padding:13px 21px;border-radius:5px;text-decoration:none;font-weight:650;margin:6px 12px 6px 0}
+.btn:hover{background:#202b46}
+figure{margin:0}
+figure svg{display:block;width:100%;background:#e9edf2;border-radius:6px;margin-bottom:18px}
+figure p,li{font-size:16px}
+ul{padding-left:20px}li+li{margin-top:9px}
+.pair{align-items:start;grid-template-columns:1fr 1fr;gap:6%}
+.small{font-size:14px;color:#495570;margin:12px 0 0}
+@media(max-width:760px){.hero,.pair,.views{grid-template-columns:1fr;gap:24px}.hero figure{max-width:420px;margin:auto}.views figure{max-width:480px}header{font-size:14px}.brand{gap:8px}section{padding:32px 0}}
+nav{display:flex;gap:clamp(14px,3vw,34px);flex-wrap:wrap;font-weight:550}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+#services h2{margin-bottom:32px}
+article{border-top:2px solid #54608b;padding-top:18px}
+article p:last-child{font-size:16px;margin-bottom:0}
+.secondary{color:#495570;font-size:16px;margin-bottom:0}
+.info{display:grid;grid-template-columns:1fr 2fr;gap:24px}
+.contact-email{margin:0}
+.hero figure{width:100%}
+@media(max-width:760px){.info{grid-template-columns:1fr;gap:0}nav{width:100%;justify-content:space-between;gap:8px;font-size:clamp(12px,3.6vw,15px)}.hero figure{max-width:420px}.hero h1{font-size:clamp(35px,11vw,54px)}}
+</style>
 
     <link
   rel="icon"
@@ -23,22 +62,33 @@
 </head>
 
 <body>
-    <header>
-        <div>
-            <a href="/">Fieldaxis Aerialworks</a>
-
-            <nav aria-label="Main navigation">
+    <header><a class="brand" href="/"><svg width="28" height="42" viewBox="0 0 38.318775 57.551819" aria-hidden="true"><g fill="#54608b" transform="translate(-17.492809 -37.47827)"><path transform="translate(-12.341041,-5.4969537)" d="m 32.161539,42.975224 h 15.328 c 0.368964,0 0.666,0.297036 0.666,0.666 v 15.327999 c 0,0.368964 -0.297036,0.666 -0.666,0.666 h -15.328 c -0.368964,0 -0.666,-0.297036 -0.666,-0.666 V 43.641224 c 0,-0.368964 0.297036,-0.666 0.666,-0.666 z"/><path transform="translate(5.9861982,-5.4901049)" d="m 32.161539,42.975224 h 15.328 c 0.368964,0 0.666,0.297036 0.666,0.666 v 15.327999 c 0,0.368964 -0.297036,0.666 -0.666,0.666 h -15.328 c -0.368964,0 -0.666,-0.297036 -0.666,-0.666 V 43.641224 c 0,-0.368964 0.297036,-0.666 0.666,-0.666 z"/><path transform="translate(-12.342216,12.839973)" d="m 32.161539,42.975224 h 15.328 c 0.368964,0 0.666,0.297036 0.666,0.666 v 15.327999 c 0,0.368964 -0.297036,0.666 -0.666,0.666 h -15.328 c -0.368964,0 -0.666,-0.297036 -0.666,-0.666 V 43.641224 c 0,-0.368964 0.297036,-0.666 0.666,-0.666 z"/><path transform="translate(4.3268778,35.394865)" d="m 32.161539,42.975224 h 15.328 c 0.368964,0 0.666,0.297036 0.666,0.666 v 15.327999 c 0,0.368964 -0.297036,0.666 -0.666,0.666 h -15.328 c -0.368964,0 -0.666,-0.297036 -0.666,-0.666 V 43.641224 c 0,-0.368964 0.297036,-0.666 0.666,-0.666 z"/><rect x="17.492809" y="74.136009" width="38.318775" height="2.5541849" rx=".7659"/></g></svg><div>Fieldaxis<span>Aerialworks</span></div></a><nav aria-label="Main navigation">
                 <a href="#services">Services</a>
                 <a href="#service-area">Service Area</a>
                 <a href="#about">About</a>
                 <a href="#contact">Contact</a>
-            </nav>
-        </div>
-    </header>
+            </nav></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" stroke="#d3dae5" fill="none"/></pattern>
+<g id="house" stroke="#34446b" stroke-width="1.7" stroke-linejoin="round">
+<path fill="#fffdf6" d="M54 82L93 56 138 121V166L54 127Z"/>
+<path fill="#d2d9e7" d="M138 121L246 71V116L138 166Z"/>
+<path fill="#54608b" d="M93 56L201 6 254 73 138 126Z"/>
+<path fill="#faf8f0" d="M45 85L93 51 144 124 138 128 92 63 50 91Z"/>
+<path fill="#b9c7e3" d="M93 51L201 1 254 73 144 124Z"/>
+<path fill="none" stroke="#8799bd" d="M108 72L216 22M124 95L233 45M137 113L246 63"/>
+<path fill="#fff" d="M134 62l24-11 17 23-24 11Z"/>
+<path fill="#54608b" d="M190 52V39q6-4 12 0V52q-6 5-12 0Z"/>
+<path fill="#d8e1ed" d="M67 100l18 8v18l-18-8Zm34 16 18 8v32l-18-8Zm51 14 23-11v18l-23 11Zm45-21 23-11v18l-23 11Z"/>
+</g>
+</defs></svg>
+
 
     <main>
-        <section id="intro">
-            <h1>Fieldaxis Aerialworks</h1>
+        <section class="hero" id="intro">
+<div><p class="label">Grand Rapids, MI · West Michigan</p>
+            <h1>Fieldaxis <strong>Aerialworks</strong></h1>
 
             <p>
                 A West Michigan aerial-services business being developed
@@ -50,13 +100,21 @@
                 Commercial flight operations will begin following completion
                 of FAA Part 107 certification.
             </p>
-        </section>
+        <a class="btn" href="#contact">Contact Us</a> <a href="/intro/">View the $75 roof offer</a></div>
+<figure><svg viewBox="0 0 320 240" role="img" aria-label="Illustration of an aerial view of a gable roof with a vent and skylight">
+<rect width="320" height="240" fill="url(#grid)"/>
+<path fill="#d2dae6" d="M22 151l144-67 136 63-144 67Z"/>
+<use href="#house" x="10" y="32"/>
+<path stroke="#54608b" fill="none" stroke-width="2" d="M18 42V18h24m236 0h24v24M18 198v24h24m236 0h24v-24"/>
+</svg></figure>
+</section>
 
 <section id="services">
     <h2>Services</h2>
 
-    <div class="service-grid">
+    <div class="views">
         <article>
+            <p class="label">01 / Overview</p>
             <h3>Aerial Documentation</h3>
             <p>
                 High-resolution aerial imagery for documenting properties,
@@ -66,6 +124,7 @@
         </article>
 
         <article>
+            <p class="label">02 / Exterior</p>
             <h3>Property &amp; Roof Documentation</h3>
             <p>
                 Systematic exterior and roof imagery intended to provide
@@ -75,6 +134,7 @@
         </article>
 
         <article>
+            <p class="label">03 / Progress</p>
             <h3>Site Progress Documentation</h3>
             <p>
                 Repeatable aerial imagery for documenting construction,
@@ -84,7 +144,7 @@
     </div>
 </section>
 
-<section id="service-area">
+<section class="info" id="service-area">
     <h2>Service Area</h2>
 
     <div class="section-content">
@@ -100,7 +160,7 @@
     </div>
 </section>
 
-<section id="about">
+<section class="info" id="about">
     <h2>About</h2>
 
     <div class="section-content">
@@ -118,7 +178,7 @@
     </div>
 </section>
 
-<section id="contact">
+<section class="info" id="contact">
     <h2>Contact</h2>
 
     <div class="section-content">
@@ -133,8 +193,9 @@
     </div>
 </section>
 
+    </main>
     <footer>
-        <p>&copy; 2026 Fieldaxis Aerialworks LLC.</p>
+        <span>&copy; 2026 Fieldaxis Aerialworks LLC.</span><a href="#intro">Back to top ↑</a>
     </footer>
 </body>
 </html>
